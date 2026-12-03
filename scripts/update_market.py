@@ -313,6 +313,20 @@ def render_towns(d):
     return "\n".join(parts)
 
 
+def render_guide_table(d):
+    """Small regional table for upgrade guides."""
+    rows = "".join(
+        f"<tr><th scope=\"row\">{esc(region)}</th>"
+        + "".join(f"<td>{money(reg['flat_types'][t]['median']) if t in reg['flat_types'] else '–'}</td>" for t in ("4 ROOM", "5 ROOM"))
+        + "</tr>" for region, reg in d["regions"].items())
+    return (f'<div class="table-wrap"><table><caption>Median HDB resale prices, {period_text(d)} (updated {esc(d["updated"])})</caption>'
+            f'<thead><tr><th scope="col">Region</th><th scope="col">4-room</th><th scope="col">5-room</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>')
+
+
+GUIDE_PAGES = ["post/how-much-cash-upgrade-hdb-to-condo.html"]
+
+
 def render_dataset_ld(d):
     ld = {
         "@context": "https://schema.org",
@@ -358,6 +372,10 @@ def render_all(d):
     inject(pu, "MARKET", render_updates(d))
     inject(pu, "MARKET-TOWNS", render_towns(d))
     inject(pu, "MARKET-LD", render_dataset_ld(d))
+    for page in GUIDE_PAGES:
+        path = os.path.join(ROOT, page)
+        if os.path.exists(path):
+            inject(path, "MARKET-GUIDE", render_guide_table(d))
     update_sitemap(d["updated"])
 
 
