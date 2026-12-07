@@ -1,6 +1,6 @@
 {
  "source": "HDB resale flat prices, data.gov.sg (dataset d_8b84c4ee58e3cfc0ece0d773c8ca6abc)",
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "latest_month": "2026-12",
  "period": {
   "from": "2026-01",
@@ -21,32 +21,32 @@
    ],
    "flat_types": {
     "3 ROOM": {
-     "count": 1006,
+     "count": 1018,
      "median": 468000.0,
      "prev_median": 469888.0,
      "change_pct": -0.4,
      "million_count": 0
     },
     "4 ROOM": {
-     "count": 2626,
+     "count": 2641,
      "median": 650000.0,
      "prev_median": 655000.0,
      "change_pct": -0.8,
-     "million_count": 57
+     "million_count": 58
     },
     "5 ROOM": {
-     "count": 1502,
+     "count": 1514,
      "median": 760000.0,
      "prev_median": 750000.0,
      "change_pct": 1.3,
      "million_count": 151
     },
     "EXECUTIVE": {
-     "count": 332,
+     "count": 334,
      "median": 917000.0,
      "prev_median": 950000.0,
      "change_pct": -3.5,
-     "million_count": 88
+     "million_count": 89
     }
    }
   },
@@ -58,28 +58,28 @@
    ],
    "flat_types": {
     "3 ROOM": {
-     "count": 682,
+     "count": 686,
      "median": 438000.0,
      "prev_median": 448000.0,
      "change_pct": -2.2,
      "million_count": 0
     },
     "4 ROOM": {
-     "count": 1924,
+     "count": 1938,
      "median": 555000.0,
      "prev_median": 575000.0,
      "change_pct": -3.5,
      "million_count": 0
     },
     "5 ROOM": {
-     "count": 1019,
+     "count": 1024,
      "median": 660000.0,
      "prev_median": 680250.0,
      "change_pct": -3.0,
      "million_count": 0
     },
     "EXECUTIVE": {
-     "count": 313,
+     "count": 317,
      "median": 880000.0,
      "prev_median": 870000.0,
      "change_pct": 1.1,
@@ -95,32 +95,32 @@
    ],
    "flat_types": {
     "3 ROOM": {
-     "count": 845,
+     "count": 850,
      "median": 455000.0,
      "prev_median": 460000.0,
      "change_pct": -1.1,
      "million_count": 0
     },
     "4 ROOM": {
-     "count": 1662,
+     "count": 1682,
      "median": 650000.0,
      "prev_median": 650000.0,
      "change_pct": 0.0,
-     "million_count": 41
+     "million_count": 42
     },
     "5 ROOM": {
-     "count": 1051,
+     "count": 1064,
      "median": 780000.0,
      "prev_median": 772000.0,
      "change_pct": 1.0,
-     "million_count": 74
+     "million_count": 76
     },
     "EXECUTIVE": {
-     "count": 440,
-     "median": 954000.0,
+     "count": 445,
+     "median": 955000.0,
      "prev_median": 958000.0,
-     "change_pct": -0.4,
-     "million_count": 144
+     "change_pct": -0.3,
+     "million_count": 146
     }
    }
   }
@@ -130,7 +130,7 @@
    "region": "North-East",
    "flat_types": {
     "3 ROOM": {
-     "count": 177,
+     "count": 179,
      "median": 545000.0,
      "prev_median": 540000.0,
      "change_pct": 0.9,
@@ -145,7 +145,7 @@
      }
     },
     "4 ROOM": {
-     "count": 833,
+     "count": 839,
      "median": 680000.0,
      "prev_median": 680000.0,
      "change_pct": 0.0,
@@ -160,8 +160,8 @@
      }
     },
     "5 ROOM": {
-     "count": 477,
-     "median": 802888.0,
+     "count": 480,
+     "median": 802944.0,
      "prev_median": 749000.0,
      "change_pct": 7.2,
      "million_count": 31,
@@ -202,6 +202,24 @@
     },
     {
      "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "409C",
+     "street": "NORTHSHORE DR",
+     "storey": "19 TO 21",
+     "area_sqm": 112.0,
+     "price": 852500.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "308A",
+     "street": "PUNGGOL WALK",
+     "storey": "01 TO 03",
+     "area_sqm": 112.0,
+     "price": 840000.0
+    },
+    {
+     "month": "2026-12",
      "flat_type": "4 ROOM",
      "block": "421B",
      "street": "NORTHSHORE DR",
@@ -217,24 +235,6 @@
      "storey": "16 TO 18",
      "area_sqm": 94.0,
      "price": 770888.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "165A",
-     "street": "PUNGGOL CTRL",
-     "storey": "16 TO 18",
-     "area_sqm": 114.0,
-     "price": 750000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "415B",
-     "street": "NORTHSHORE DR",
-     "storey": "13 TO 15",
-     "area_sqm": 95.0,
-     "price": 720000.0
     }
    ]
   },
@@ -242,7 +242,7 @@
    "region": "North-East",
    "flat_types": {
     "3 ROOM": {
-     "count": 128,
+     "count": 129,
      "median": 545000.0,
      "prev_median": 540000.0,
      "change_pct": 0.9,
@@ -257,7 +257,7 @@
      }
     },
     "4 ROOM": {
-     "count": 790,
+     "count": 794,
      "median": 640000.0,
      "prev_median": 650000.0,
      "change_pct": -1.5,
@@ -272,7 +272,7 @@
      }
     },
     "5 ROOM": {
-     "count": 559,
+     "count": 565,
      "median": 695000.0,
      "prev_median": 708000.0,
      "change_pct": -1.8,
@@ -287,7 +287,7 @@
      }
     },
     "EXECUTIVE": {
-     "count": 123,
+     "count": 124,
      "median": 845000.0,
      "prev_median": 833500.0,
      "change_pct": 1.4,
@@ -323,30 +323,30 @@
     },
     {
      "month": "2026-12",
+     "flat_type": "4 ROOM",
+     "block": "215B",
+     "street": "COMPASSVALE DR",
+     "storey": "13 TO 15",
+     "area_sqm": 92.0,
+     "price": 868888.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "212B",
+     "street": "COMPASSVALE DR",
+     "storey": "13 TO 15",
+     "area_sqm": 120.0,
+     "price": 820000.0
+    },
+    {
+     "month": "2026-12",
      "flat_type": "5 ROOM",
      "block": "331A",
      "street": "ANCHORVALE ST",
      "storey": "07 TO 09",
      "area_sqm": 112.0,
      "price": 810000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "323B",
-     "street": "SENGKANG EAST WAY",
-     "storey": "07 TO 09",
-     "area_sqm": 110.0,
-     "price": 718000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "355A",
-     "street": "ANCHORVALE LANE",
-     "storey": "13 TO 15",
-     "area_sqm": 93.0,
-     "price": 706000.0
     }
    ]
   },
@@ -354,7 +354,7 @@
    "region": "North-East",
    "flat_types": {
     "3 ROOM": {
-     "count": 233,
+     "count": 235,
      "median": 445888.0,
      "prev_median": 452000.0,
      "change_pct": -1.4,
@@ -369,7 +369,7 @@
      }
     },
     "4 ROOM": {
-     "count": 546,
+     "count": 547,
      "median": 618888.0,
      "prev_median": 628000.0,
      "change_pct": -1.5,
@@ -384,10 +384,10 @@
      }
     },
     "5 ROOM": {
-     "count": 256,
-     "median": 776000.0,
+     "count": 258,
+     "median": 777500.0,
      "prev_median": 775000.0,
-     "change_pct": 0.1,
+     "change_pct": 0.3,
      "million_count": 21,
      "max": {
       "price": 1180000.0,
@@ -399,11 +399,11 @@
      }
     },
     "EXECUTIVE": {
-     "count": 131,
+     "count": 132,
      "median": 960000.0,
      "prev_median": 986500.0,
      "change_pct": -2.7,
-     "million_count": 41,
+     "million_count": 42,
      "max": {
       "price": 1292000.0,
       "block": "221",
@@ -427,6 +427,15 @@
     {
      "month": "2026-12",
      "flat_type": "EXECUTIVE",
+     "block": "834",
+     "street": "HOUGANG CTRL",
+     "storey": "04 TO 06",
+     "area_sqm": 147.0,
+     "price": 1058000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "EXECUTIVE",
      "block": "634",
      "street": "HOUGANG AVE 8",
      "storey": "04 TO 06",
@@ -436,29 +445,20 @@
     {
      "month": "2026-12",
      "flat_type": "5 ROOM",
+     "block": "470A",
+     "street": "UPP SERANGOON CRES",
+     "storey": "10 TO 12",
+     "area_sqm": 112.0,
+     "price": 890000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
      "block": "424",
      "street": "HOUGANG AVE 6",
      "storey": "13 TO 15",
      "area_sqm": 132.0,
      "price": 888000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "133",
-     "street": "LOR AH SOO",
-     "storey": "01 TO 03",
-     "area_sqm": 138.0,
-     "price": 860000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "476C",
-     "street": "UPP SERANGOON VIEW",
-     "storey": "16 TO 18",
-     "area_sqm": 95.0,
-     "price": 850000.0
     }
    ]
   },
@@ -466,7 +466,7 @@
    "region": "North-East",
    "flat_types": {
     "3 ROOM": {
-     "count": 87,
+     "count": 88,
      "median": 460000.0,
      "prev_median": 465000.0,
      "change_pct": -1.1,
@@ -481,7 +481,7 @@
      }
     },
     "4 ROOM": {
-     "count": 168,
+     "count": 170,
      "median": 651500.0,
      "prev_median": 660000.0,
      "change_pct": -1.3,
@@ -496,10 +496,10 @@
      }
     },
     "5 ROOM": {
-     "count": 67,
-     "median": 845000.0,
+     "count": 68,
+     "median": 841500.0,
      "prev_median": 810000.0,
-     "change_pct": 4.3,
+     "change_pct": 3.9,
      "million_count": 10,
      "max": {
       "price": 1068888.0,
@@ -530,11 +530,38 @@
     {
      "month": "2026-12",
      "flat_type": "4 ROOM",
+     "block": "332",
+     "street": "SERANGOON AVE 3",
+     "storey": "01 TO 03",
+     "area_sqm": 103.0,
+     "price": 790000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "117",
+     "street": "SERANGOON NTH AVE 1",
+     "storey": "10 TO 12",
+     "area_sqm": 121.0,
+     "price": 668000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
      "block": "238",
      "street": "SERANGOON AVE 2",
      "storey": "04 TO 06",
      "area_sqm": 84.0,
      "price": 608000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
+     "block": "111",
+     "street": "SERANGOON NTH AVE 1",
+     "storey": "01 TO 03",
+     "area_sqm": 91.0,
+     "price": 521000.0
     },
     {
      "month": "2026-11",
@@ -544,33 +571,6 @@
      "storey": "04 TO 06",
      "area_sqm": 146.0,
      "price": 1257000.0
-    },
-    {
-     "month": "2026-11",
-     "flat_type": "EXECUTIVE",
-     "block": "318",
-     "street": "SERANGOON AVE 2",
-     "storey": "04 TO 06",
-     "area_sqm": 151.0,
-     "price": 1250000.0
-    },
-    {
-     "month": "2026-11",
-     "flat_type": "EXECUTIVE",
-     "block": "142",
-     "street": "SERANGOON NTH AVE 1",
-     "storey": "01 TO 03",
-     "area_sqm": 151.0,
-     "price": 1090000.0
-    },
-    {
-     "month": "2026-11",
-     "flat_type": "EXECUTIVE",
-     "block": "539",
-     "street": "SERANGOON NTH AVE 4",
-     "storey": "01 TO 03",
-     "area_sqm": 147.0,
-     "price": 965000.0
     }
    ]
   },
@@ -578,7 +578,7 @@
    "region": "North-East",
    "flat_types": {
     "3 ROOM": {
-     "count": 381,
+     "count": 387,
      "median": 430000.0,
      "prev_median": 440000.0,
      "change_pct": -2.3,
@@ -593,11 +593,11 @@
      }
     },
     "4 ROOM": {
-     "count": 289,
+     "count": 291,
      "median": 615000.0,
      "prev_median": 597944.0,
      "change_pct": 2.9,
-     "million_count": 57,
+     "million_count": 58,
      "max": {
       "price": 1168888.0,
       "block": "228A",
@@ -642,6 +642,15 @@
     {
      "month": "2026-12",
      "flat_type": "4 ROOM",
+     "block": "228A",
+     "street": "ANG MO KIO ST 23",
+     "storey": "13 TO 15",
+     "area_sqm": 96.0,
+     "price": 1080000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
      "block": "588C",
      "street": "ANG MO KIO ST 52",
      "storey": "22 TO 24",
@@ -660,29 +669,20 @@
     {
      "month": "2026-12",
      "flat_type": "4 ROOM",
+     "block": "234",
+     "street": "ANG MO KIO AVE 3",
+     "storey": "01 TO 03",
+     "area_sqm": 102.0,
+     "price": 650000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
      "block": "512",
      "street": "ANG MO KIO AVE 8",
      "storey": "10 TO 12",
      "area_sqm": 93.0,
      "price": 590000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "634",
-     "street": "ANG MO KIO AVE 6",
-     "storey": "07 TO 09",
-     "area_sqm": 91.0,
-     "price": 570000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "438",
-     "street": "ANG MO KIO AVE 10",
-     "storey": "07 TO 09",
-     "area_sqm": 92.0,
-     "price": 548000.0
     }
    ]
   },
@@ -705,7 +705,7 @@
      }
     },
     "4 ROOM": {
-     "count": 819,
+     "count": 822,
      "median": 545000.0,
      "prev_median": 560000.0,
      "change_pct": -2.7,
@@ -720,7 +720,7 @@
      }
     },
     "5 ROOM": {
-     "count": 533,
+     "count": 537,
      "median": 650000.0,
      "prev_median": 668000.0,
      "change_pct": -2.7,
@@ -735,7 +735,7 @@
      }
     },
     "EXECUTIVE": {
-     "count": 180,
+     "count": 182,
      "median": 912500.0,
      "prev_median": 900000.0,
      "change_pct": 1.4,
@@ -754,11 +754,29 @@
     {
      "month": "2026-12",
      "flat_type": "EXECUTIVE",
+     "block": "403",
+     "street": "WOODLANDS ST 41",
+     "storey": "10 TO 12",
+     "area_sqm": 162.0,
+     "price": 965000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "EXECUTIVE",
      "block": "528",
      "street": "WOODLANDS DR 14",
      "storey": "10 TO 12",
      "area_sqm": 145.0,
      "price": 950000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "EXECUTIVE",
+     "block": "581",
+     "street": "WOODLANDS DR 16",
+     "storey": "10 TO 12",
+     "area_sqm": 131.0,
+     "price": 878000.0
     },
     {
      "month": "2026-12",
@@ -772,29 +790,11 @@
     {
      "month": "2026-12",
      "flat_type": "5 ROOM",
-     "block": "822",
-     "street": "WOODLANDS ST 82",
-     "storey": "07 TO 09",
-     "area_sqm": 128.0,
-     "price": 650000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "898B",
-     "street": "WOODLANDS DR 50",
-     "storey": "07 TO 09",
-     "area_sqm": 118.0,
-     "price": 638888.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "632",
-     "street": "WOODLANDS RING RD",
-     "storey": "10 TO 12",
-     "area_sqm": 121.0,
-     "price": 628000.0
+     "block": "367",
+     "street": "WOODLANDS AVE 5",
+     "storey": "04 TO 06",
+     "area_sqm": 124.0,
+     "price": 752888.0
     }
    ]
   },
@@ -802,7 +802,7 @@
    "region": "North",
    "flat_types": {
     "3 ROOM": {
-     "count": 387,
+     "count": 391,
      "median": 430000.0,
      "prev_median": 435000.0,
      "change_pct": -1.1,
@@ -817,7 +817,7 @@
      }
     },
     "4 ROOM": {
-     "count": 739,
+     "count": 746,
      "median": 550000.0,
      "prev_median": 570000.0,
      "change_pct": -3.5,
@@ -901,12 +901,12 @@
     },
     {
      "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "715",
-     "street": "YISHUN ST 71",
-     "storey": "01 TO 03",
-     "area_sqm": 122.0,
-     "price": 590000.0
+     "flat_type": "4 ROOM",
+     "block": "506C",
+     "street": "YISHUN AVE 4",
+     "storey": "07 TO 09",
+     "area_sqm": 93.0,
+     "price": 618000.0
     }
    ]
   },
@@ -929,7 +929,7 @@
      }
     },
     "4 ROOM": {
-     "count": 366,
+     "count": 370,
      "median": 600000.0,
      "prev_median": 625000.0,
      "change_pct": -4.0,
@@ -944,7 +944,7 @@
      }
     },
     "5 ROOM": {
-     "count": 231,
+     "count": 232,
      "median": 640000.0,
      "prev_median": 675000.0,
      "change_pct": -5.2,
@@ -959,7 +959,7 @@
      }
     },
     "EXECUTIVE": {
-     "count": 66,
+     "count": 68,
      "median": 760000.0,
      "prev_median": 749688.0,
      "change_pct": 1.4,
@@ -986,6 +986,24 @@
     },
     {
      "month": "2026-12",
+     "flat_type": "4 ROOM",
+     "block": "118A",
+     "street": "CANBERRA CRES",
+     "storey": "10 TO 12",
+     "area_sqm": 92.0,
+     "price": 818000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
+     "block": "131C",
+     "street": "CANBERRA CRES",
+     "storey": "04 TO 06",
+     "area_sqm": 92.0,
+     "price": 800000.0
+    },
+    {
+     "month": "2026-12",
      "flat_type": "EXECUTIVE",
      "block": "357B",
      "street": "ADMIRALTY DR",
@@ -996,29 +1014,11 @@
     {
      "month": "2026-12",
      "flat_type": "EXECUTIVE",
-     "block": "468A",
+     "block": "469A",
      "street": "ADMIRALTY DR",
-     "storey": "04 TO 06",
+     "storey": "16 TO 18",
      "area_sqm": 137.0,
-     "price": 672000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "323",
-     "street": "SEMBAWANG CL",
-     "storey": "07 TO 09",
-     "area_sqm": 120.0,
-     "price": 635000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "487",
-     "street": "ADMIRALTY LINK",
-     "storey": "13 TO 15",
-     "area_sqm": 94.0,
-     "price": 565000.0
+     "price": 770000.0
     }
    ]
   },
@@ -1026,7 +1026,7 @@
    "region": "East",
    "flat_types": {
     "3 ROOM": {
-     "count": 364,
+     "count": 367,
      "median": 490000.0,
      "prev_median": 490000.0,
      "change_pct": 0.0,
@@ -1041,10 +1041,10 @@
      }
     },
     "4 ROOM": {
-     "count": 881,
-     "median": 668000.0,
+     "count": 890,
+     "median": 669000.0,
      "prev_median": 668000.0,
-     "change_pct": 0.0,
+     "change_pct": 0.1,
      "million_count": 0,
      "max": {
       "price": 928000.0,
@@ -1056,11 +1056,11 @@
      }
     },
     "5 ROOM": {
-     "count": 597,
-     "median": 815000.0,
+     "count": 600,
+     "median": 815444.0,
      "prev_median": 812000.0,
      "change_pct": 0.4,
-     "million_count": 27,
+     "million_count": 28,
      "max": {
       "price": 1120000.0,
       "block": "519B",
@@ -1071,11 +1071,11 @@
      }
     },
     "EXECUTIVE": {
-     "count": 174,
+     "count": 178,
      "median": 980000.0,
      "prev_median": 965000.0,
      "change_pct": 1.6,
-     "million_count": 75,
+     "million_count": 77,
      "max": {
       "price": 1275000.0,
       "block": "938",
@@ -1087,6 +1087,33 @@
     }
    },
    "recent": [
+    {
+     "month": "2026-12",
+     "flat_type": "EXECUTIVE",
+     "block": "894",
+     "street": "TAMPINES ST 81",
+     "storey": "10 TO 12",
+     "area_sqm": 146.0,
+     "price": 1040000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "EXECUTIVE",
+     "block": "894",
+     "street": "TAMPINES ST 81",
+     "storey": "04 TO 06",
+     "area_sqm": 146.0,
+     "price": 1030000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "624A",
+     "street": "TAMPINES AVE 12",
+     "storey": "10 TO 12",
+     "area_sqm": 113.0,
+     "price": 1000000.0
+    },
     {
      "month": "2026-12",
      "flat_type": "5 ROOM",
@@ -1104,33 +1131,6 @@
      "storey": "01 TO 03",
      "area_sqm": 146.0,
      "price": 990000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "EXECUTIVE",
-     "block": "495B",
-     "street": "TAMPINES ST 43",
-     "storey": "04 TO 06",
-     "area_sqm": 146.0,
-     "price": 943000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "EXECUTIVE",
-     "block": "430",
-     "street": "TAMPINES ST 41",
-     "storey": "10 TO 12",
-     "area_sqm": 143.0,
-     "price": 901000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "5 ROOM",
-     "block": "606D",
-     "street": "TAMPINES ST 61",
-     "storey": "04 TO 06",
-     "area_sqm": 112.0,
-     "price": 880000.0
     }
    ]
   },
@@ -1153,10 +1153,10 @@
      }
     },
     "4 ROOM": {
-     "count": 266,
-     "median": 634000.0,
+     "count": 267,
+     "median": 635000.0,
      "prev_median": 634000.0,
-     "change_pct": 0.0,
+     "change_pct": 0.2,
      "million_count": 0,
      "max": {
       "price": 872500.0,
@@ -1168,7 +1168,7 @@
      }
     },
     "5 ROOM": {
-     "count": 226,
+     "count": 232,
      "median": 735000.0,
      "prev_median": 725000.0,
      "change_pct": 1.4,
@@ -1250,7 +1250,7 @@
    "region": "East",
    "flat_types": {
     "3 ROOM": {
-     "count": 462,
+     "count": 464,
      "median": 415000.0,
      "prev_median": 430000.0,
      "change_pct": -3.5,
@@ -1265,11 +1265,11 @@
      }
     },
     "4 ROOM": {
-     "count": 515,
-     "median": 593000.0,
+     "count": 525,
+     "median": 595000.0,
      "prev_median": 590000.0,
-     "change_pct": 0.5,
-     "million_count": 41,
+     "change_pct": 0.8,
+     "million_count": 42,
      "max": {
       "price": 1280000.0,
       "block": "222A",
@@ -1280,11 +1280,11 @@
      }
     },
     "5 ROOM": {
-     "count": 228,
-     "median": 809000.0,
+     "count": 232,
+     "median": 812500.0,
      "prev_median": 762500.0,
-     "change_pct": 6.1,
-     "million_count": 44,
+     "change_pct": 6.6,
+     "million_count": 45,
      "max": {
       "price": 1588000.0,
       "block": "152B",
@@ -1295,7 +1295,7 @@
      }
     },
     "EXECUTIVE": {
-     "count": 67,
+     "count": 68,
      "median": 1030000.0,
      "prev_median": 995000.0,
      "change_pct": 3.5,
@@ -1311,6 +1311,15 @@
     }
    },
    "recent": [
+    {
+     "month": "2026-12",
+     "flat_type": "5 ROOM",
+     "block": "153B",
+     "street": "BEDOK STH RD",
+     "storey": "13 TO 15",
+     "area_sqm": 113.0,
+     "price": 1448888.0
+    },
     {
      "month": "2026-12",
      "flat_type": "5 ROOM",
@@ -1332,29 +1341,20 @@
     {
      "month": "2026-12",
      "flat_type": "4 ROOM",
+     "block": "153A",
+     "street": "BEDOK STH RD",
+     "storey": "16 TO 18",
+     "area_sqm": 93.0,
+     "price": 1208000.0
+    },
+    {
+     "month": "2026-12",
+     "flat_type": "4 ROOM",
      "block": "222A",
      "street": "BEDOK NTH DR",
      "storey": "04 TO 06",
      "area_sqm": 92.0,
      "price": 1111800.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "154A",
-     "street": "BEDOK STH RD",
-     "storey": "13 TO 15",
-     "area_sqm": 93.0,
-     "price": 1038000.0
-    },
-    {
-     "month": "2026-12",
-     "flat_type": "4 ROOM",
-     "block": "153A",
-     "street": "BEDOK STH RD",
-     "storey": "04 TO 06",
-     "area_sqm": 93.0,
-     "price": 930000.0
     }
    ]
   }
